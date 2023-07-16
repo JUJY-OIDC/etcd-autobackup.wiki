@@ -62,3 +62,7 @@
 https://docs.oracle.com/en-us/iaas/Content/API/Concepts/apisigningkey.htm#two
 
 # Cloudshell로 OKE 접근하기
+
+### 클러스터에 액세스
+VCN-Native 공용 끝점을 통해 클러스터에 대한 kubeconfig에 액세스하기 위해 다음 명령 실행
+> oci ce cluster create-kubeconfig --cluster-id <cluster_id> --file $HOME/.kube/config --region <region> --token-version 2.0.0 --kube-endpoint PUBLIC_ENDPOINT
