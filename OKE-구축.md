@@ -58,4 +58,7 @@
 `kubectl cluster-info`
 `kubectl get nodes`
 
+### Reference
+https://docs.oracle.com/en-us/iaas/Content/API/Concepts/apisigningkey.htm#two
+
 # Cloudshell로 OKE 접근하기
