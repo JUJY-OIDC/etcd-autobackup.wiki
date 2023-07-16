@@ -2,4 +2,4 @@
 
 # WIKI
 - [ETCD](https://github.com/JUJY-OIDC/etcd-autobackup.wiki.git)
-- [OKE 구축]()
+- [OKE 구축](https://github.com/JUJY-OIDC/etcd-autobackup.wiki.git)
