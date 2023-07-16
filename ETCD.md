@@ -67,8 +67,8 @@ watch api는 etcd 클러스터의 데이터 변경을 실시간으로 감지하�
 
 Reference
 
-[How to take a snapshot of etcd and restore it on the Kubernetes cluster.](https://blog.knoldus.com/how-to-take-a-snapshot-of-etcd-and-restore-it-on-the-kubernetes-cluster/)](https://blog.knoldus.com/how-to-take-a-snapshot-of-etcd-and-restore-it-on-the-kubernetes-cluster/)
+[How to take a snapshot of etcd and restore it on the Kubernetes cluster.](https://blog.knoldus.com/how-to-take-a-snapshot-of-etcd-and-restore-it-on-the-kubernetes-cluster/)
 
-[Operating etcd clusters for Kubernetes](https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/#backing-up-an-etcd-cluster)](https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/#backing-up-an-etcd-cluster)
+[Operating etcd clusters for Kubernetes](https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/#backing-up-an-etcd-cluster)
 
-[CKA 준비 (1) ETCD Backup & Restore](https://cumulus.tistory.com/95)](https://cumulus.tistory.com/95)
+[CKA 준비 (1) ETCD Backup & Restore](https://cumulus.tistory.com/95)
