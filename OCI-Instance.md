@@ -119,6 +119,10 @@ cd etcd
 export PATH="$PATH:`pwd`/bin"
 export ETCDCTL_API=3
 ```
+로컬에서 스냅샷 생성 테스트
+```
+sudo ETCDCTL_API=3 etcdctl snapshot save --endpoints=127.0.0.1:2379 --cacert=ca.crt --cert=server.crt --key=server.key etcd-backup --debug
+```
 ```
 INFO: 2023/07/17 17:58:15 parsed scheme: ""
 INFO: 2023/07/17 17:58:15 scheme "" not registered, fallback to default scheme
