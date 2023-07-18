@@ -1,5 +1,5 @@
-## OCI Instance Kubeadm
-OCI Instance에 kubeadm으로 쿠버네티스 클러스터 구축 ; 단일 노드 구성
+## OCI Instance
+
 <html>
 <body>
 <!--StartFragment-->
@@ -16,6 +16,9 @@ Memory | 16GB
 <!--EndFragment-->
 </body>
 </html>
+
+## Kubernetes Cluster Setting
+OCI Instance에 kubeadm으로 쿠버네티스 클러스터 구축 ; 단일 노드 구성
 
 Swap Disable
 ```
