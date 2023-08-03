@@ -20,7 +20,8 @@ backup 을 생성하기 위해 다음의 정보가 필요하다.
 - cacert certificate
 
 <aside>
-💡 etcdctl : etcd 관리 명령 cli 로 k8s master node 에 `etcdctl` 를 설치하여 사용한다.
+
+💡 etcdctl : etcd 관리 명령 cli 로 k8s master node 에 `etcdctl`을 설치하여 사용한다.
 
 </aside>
 
