@@ -37,7 +37,7 @@ spec:
 
 → 현재 master node 에 worker node taint 를 해지해서 같이 사용중이다. master node 의 ip 가 고정 ip 라 dns 통신이 되는 것으로 예상된다.
 
-**🧐 알맞은 방법일까 **
+**🧐 보안적으로 알맞은 방법일까?**
 
 pod 는 ReplicaSet 과 같은 controller 에서 자유롭게 생겼다가 없어질 수 있다. 따라서 고정 ip 가 아닌 임시 ip 를 가지고 있다. 
 
