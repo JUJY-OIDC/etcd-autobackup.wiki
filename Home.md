@@ -1,4 +1,5 @@
 # 📚 WIKI
+- [개발프로세스 정리](https://github.com/JUJY-OIDC/etcd-autobackup/wiki/%EA%B0%9C%EB%B0%9C-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EC%A0%95%EB%A6%AC)
 - [ETCD](https://github.com/JUJY-OIDC/etcd-autobackup.wiki.git)
 - [OKE 구축](https://github.com/JUJY-OIDC/etcd-autobackup.wiki.git)
 - [OCI instance K8S cluster 구축](https://github.com/JUJY-OIDC/etcd-autobackup/wiki/OCI-Instance)
